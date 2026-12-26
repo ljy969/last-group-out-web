@@ -34,7 +34,7 @@ Or play locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR-USERNAME/last-group-out.git
+git clone https://github.com/ljy969/last-group-out-web.git
 cd last-group-out
 
 # Option 1: just open index.html in your browser
@@ -114,7 +114,7 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 本地运行：
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/last-group-out.git
+git clone https://github.com/ljy969/last-group-out-web.git
 cd last-group-out
 
 # 方式一：直接用浏览器打开 index.html
