@@ -3,7 +3,8 @@
 # Last Group Out — Web Edition
 
 **A 2D tactical extraction shooter that runs entirely in your browser.**
-** Loot. Fight. Survive. Extract. **
+
+** Loot. Fight. Survive. Extract. ** 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Built with React](https://img.shields.io/badge/React-19-61dafb.svg)](https://react.dev/)
@@ -27,7 +28,7 @@ The entire game is bundled into a **single `index.html` file** — no install, n
 
 ## Play
 
-▶ **Live Demo:** `https://YOUR-USERNAME.github.io/last-group-out/`
+▶ **Live Demo:** `https://ljy969.github.io/last-group-out-web/`
 
 Or play locally:
 
@@ -79,13 +80,6 @@ last-group-out/
 └── LICENSE      # MIT License
 ```
 
-## Deployment (GitHub Pages)
-
-1. Push this repository to GitHub
-2. Go to **Settings → Pages**
-3. Under **Source**, choose **Deploy from a branch**
-4. Select branch `main` and folder `/ (root)`, then save
-5. Your game goes live at `https://YOUR-USERNAME.github.io/last-group-out/`
 
 ## Roadmap
 
@@ -115,7 +109,7 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ## 在线试玩
 
-▶ **在线 Demo：** `https://YOUR-USERNAME.github.io/last-group-out/`
+▶ **在线 Demo：** `https://ljy969.github.io/last-group-out-web/`
 
 本地运行：
 
